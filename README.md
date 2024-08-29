@@ -4,13 +4,13 @@ Post and share the image on **X/Twitter** and a few other hosting sites, which w
 
 **With ***pdvzip***, you can embed a single ZIP file up to a maximum size of ~1GB.**  
 **Compatible hosting sites, listed below, have their own, much smaller, size limits (cover image + archive file):**
-* *X/Twitter (5MB + [***Dimension limits***](https://github.com/CleasbyCode/pdvzip?tab=readme-ov-file#png-image-requirements-for-arbitrary-data-preservation)), Flickr (200MB), ImgBB (32MB), PostImage (24MB), ImgPile (8MB).*
+* *X/Twitter (5MB + [***Dimension limits***](https://github.com/CleasbyCode/pdvzip-1?tab=readme-ov-file#png-image-requirements-for-arbitrary-data-preservation)), Flickr (200MB), ImgBB (32MB), PostImage (24MB), ImgPile (8MB).*
   
 ![Demo Image](https://github.com/CleasbyCode/pdvzip-1/blob/main/demo_image/pzip_30892.png)  
 *Image credit:* [***@z3pio_***](https://x.com/z3pio_)
  
 Based on the similar idea by [***David Buchanan***](https://www.da.vidbuchanan.co.uk/), from his original Python program [***tweetable-polyglot-png***](https://github.com/DavidBuchanan314/tweetable-polyglot-png),  
-**pdvzip** uses different methods for [***storing***](https://github.com/CleasbyCode/pdvzip#png-image-requirements-for-arbitrary-data-preservation) and [***extracting***](https://github.com/CleasbyCode/pdvzip#extracting-your-embedded-files) embedded files within a PNG image.  
+**pdvzip** uses different methods for [***storing***](https://github.com/CleasbyCode/pdvzip#png-image-requirements-for-arbitrary-data-preservation) and [***extracting***](https://github.com/CleasbyCode/pdvzip-1#extracting-your-embedded-files) embedded files within a PNG image.  
 
 Demo Videos: [***Python***](https://youtu.be/8pDWNaBXsIw) | [***Folder***](https://youtu.be/K6E0dYsTVYs) | [***MP4***](https://youtu.be/UUqsQVo2k40) | [***Executable***](https://youtu.be/V6iwfq4qfCQ) | [***PowerShell***](https://youtu.be/uEWyCfNj7g8) | [***PDF***](https://youtu.be/ru83yVcDi8k) | [***Shell Script***](https://youtu.be/39xEmJXqEz0) | [***JAR***](https://youtu.be/3FZ8COgG0vU)
 
@@ -43,7 +43,7 @@ Complete!
 ## Extracting Your Embedded File(s)  
 **Important:** When saving images from **X/Twitter**, click the image in the post to **fully expand it**, before saving.  
 
-***The following section covers the extraction of embedded ZIP files.  [***JAR***](https://github.com/CleasbyCode/pdvzip/tree/main?tab=readme-ov-file#executing-embedded-jar-files) files are covered later.***  
+***The following section covers the extraction of embedded ZIP files.  [***JAR***](https://github.com/CleasbyCode/pdvzip-1/tree/main?tab=readme-ov-file#executing-embedded-jar-files) files are covered later.***  
 
 **pdvzip** (for **Linux**) will attempt to automatically set executable permissions on newly created polyglot image files.  
 
